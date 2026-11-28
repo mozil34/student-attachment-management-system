@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 :::writing{variant="document" id="63821"}
+=======
+::writing{variant="document" id="63821"}
+>>>>>>> 15dd0cbce3f362f3e148f43de17d0114432eec91
 # Student Industrial Attachment Management System
 
 A web-based Student Industrial Attachment Management System developed to improve the management of industrial attachment opportunities, student placements, supervision and progress monitoring.
@@ -259,4 +263,4 @@ GitHub: [@mozil34](https://github.com/mozil34)
 ---
 
 *Developed as an academic project to demonstrate practical skills in web application development, database management and software engineering.*
-:::
+
