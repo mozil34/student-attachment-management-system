@@ -14,6 +14,22 @@ The Student Industrial Attachment Management System is an academic software deve
 The system aims to simplify communication and coordination between students, administrators, coordinators and supervisors throughout the attachment process.
 
 This project was developed as an academic prototype for demonstration and learning purposes. It is not an officially deployed KCA University system.
+## System Screenshots
+
+### Landing Page
+![Landing Page](screenshots/myUI.png)
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Administrator Dashboard
+![Administrator Dashboard](screenshots/manauser.png)
+
+### organisation management
+![Student Dashboard](screenshots/orgman.png)
+
+### Registration
+![Attachment Opportunities](screenshots/register.png)
 
 ## Project Objectives
 
